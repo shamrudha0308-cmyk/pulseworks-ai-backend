@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, Arial, sans-serif; color: #182230; background: #f5f7fb; }
+.banner { padding: 12px 24px; color: #fff; background: #243b67; font-size: 14px; }
+.page { min-height: 100vh; }
+.welcome { max-width: 760px; margin: 12vh auto; padding: 48px; background: #fff; border: 1px solid #e5eaf2; border-radius: 18px; box-shadow: 0 12px 40px #20305012; }
+.eyebrow { color: #5474b8; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; }
+h1 { margin: 12px 0; font-size: clamp(28px, 5vw, 42px); }
+.welcome > p:not(.eyebrow) { color: #667085; }
+.status { margin-top: 28px; padding: 14px 16px; background: #f1f5fb; border-radius: 10px; font-size: 14px; }
